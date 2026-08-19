@@ -26,3 +26,7 @@ setup_db:
 # ==========================
 test:
 	uv run manage.py test
+
+migrate:
+	uv run manage.py makemigrations
+	uv run manage.py migrate
